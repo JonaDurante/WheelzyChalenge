@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/5/FileProcessor/.vs
+/5/FileProcessor/bin/Debug/net9.0
+/5/FileProcessor/obj
+/5/.vs
